@@ -1,0 +1,173 @@
+Java Introduction & Basics
+🎯 20 Interview Questions
+================================
+Basic Level
+What is Java?
+What are the main features of Java?
+Why is Java called a platform-independent language?
+Why is Java called an object-oriented programming language?
+What is the difference between Java and C?
+What is the difference between Java and C++?
+What is bytecode in Java?
+What is the difference between source code and bytecode?
+JDK, JRE & JVM
+What is JDK?
+What is JRE?
+What is JVM?
+What is the difference between JDK, JRE, and JVM?
+What are the main components of JDK?
+What is the role of JVM in Java?
+Is JVM platform-independent or platform-dependent? Explain.
+Java Execution & Program Structure
+Explain the complete execution process of a Java program.
+What happens when we compile a .java file?
+What is the purpose of the main() method in Java?
+Why is the main() method declared as public static void main(String[] args)?
+Can we execute a Java program without a main() method? Explain.
+
+💻 10 Java Programs
+===============================
+🟢 Basic — 1
+
+1. Hello World Program
+
+Write a Java program to print:
+
+Hello World
+Welcome to Java
+🟢 Basic — 2
+
+2. Print Personal Information
+
+Write a Java program to display:
+
+Name    : Namdev
+Age     : 30
+City    : Pune	
+Course  : Java Full Stack
+🟢 Basic — 3
+
+3. ava Program Information
+
+Write a Java program to display the following information:
+
+Programming Language : Java
+Developer            : James Gosling
+First Released       : 1995
+Platform             : Platform Independent
+Paradigm             : Object Oriented
+
+
+4. Print Java Program Structure
+
+Write a Java program that demonstrates the basic structure of a Java program using:
+
+Class
+main() method
+System.out.println()
+🟡 Intermediate — 5
+
+5. Print Multiple Lines Using Escape Sequences
+
+Write a Java program to print the following output using escape sequences:
+
+Name    : Java
+Version : 17
+Type    : Programming Language
+
+Java is:
+    Simple
+    Secure
+    Portable
+
+Use \n, \t, and appropriate escape characters.
+
+🟡 Intermediate — 6
+
+6. Command-Line Arguments
+
+Write a Java program that accepts the user's name through command-line arguments and prints:
+
+Welcome, Namdev
+
+For example:
+
+java Test Namdev
+🟡 Intermediate — 7
+
+7. Print Command-Line Multiple Arguments
+
+Write a Java program that accepts:
+
+Name
+City
+Course
+
+through command-line arguments and displays them.
+
+Example:
+
+java Student Namdev Pune Java
+
+Output:
+
+Name   : Namdev
+City   : Pune
+Course : Java
+🟡 Intermediate — 8
+
+8. Understand Class and Main Method
+
+Create a Java class named Student containing:
+
+main() method
+Three System.out.println() statements
+Student name
+Course name
+Institute name
+
+Run the program from the command line using:
+
+javac Student.java
+java Student
+🔴 Hard — 9
+
+9. Demonstrate Multiple Classes
+
+Create two Java classes:
+
+Student
+Teacher
+
+Each class should contain its own main() method.
+
+Execute both classes separately and display different messages.
+
+The objective is to understand:
+
+.java file
+.class file
+Class name
+JVM execution
+main() method
+🔴 Hard — 10
+
+10. Java Compilation & Execution Practical
+
+Create a Java program named:
+
+Demo.java
+
+Perform the complete process manually:
+
+Demo.java
+   ↓
+javac Demo.java
+   ↓
+Demo.class
+   ↓
+java Demo
+   ↓
+JVM
+   ↓
+Output
